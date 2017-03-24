@@ -2,6 +2,12 @@ However, project is developing with Eclipse and VS(2013) with generating target 
 
 In VS projects it is possible to use library as NuGet package:
 
+https://www.nuget.org/packages/EasyCmdLineReader/
+
+https://www.nuget.org/packages/EasyCmdLineReader.redist/
+
+https://www.nuget.org/packages/EasyCmdLineReader.symbols/
+
 **General info and code example.**
 
 Always when application is running from console we are placing arguments like in these examples
