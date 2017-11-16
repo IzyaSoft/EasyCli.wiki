@@ -1,1 +1,3 @@
-Welcome to the EasyCmdLineReader wiki!
+EasyCli wiki.
+
+For how to use please see readme.md
